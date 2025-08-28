@@ -1,0 +1,281 @@
+* {
+  text-transform: capitalize;
+  font-family: "Outfit";
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(../images/cities/Iran.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main-container {
+  gap: 3rem;
+  height: 600px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.size-6 {
+  width: 30px;
+}
+
+.left-container {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  border-radius: 15px;
+  height: 600px;
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.27);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(5.7px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  text-align: center;
+}
+
+.search {
+  width: 100%;
+}
+
+.search-bar {
+  font-size: 17px;
+  border: 1px solid rgb(218, 218, 218);
+  border-radius: 20px;
+  margin-top: 1rem;
+  padding: 0.7rem 2.6rem;
+}
+
+.search-bar:focus {
+  border: none;
+  outline: 0.5px solid rgb(218, 218, 218);
+}
+
+.search-btn {
+  cursor: pointer;
+  background-color: #426261;
+  color: white;
+  font-size: 17px;
+  border-radius: 0 30px 30px 0;
+  border: none;
+  margin-left: -40px;
+  padding: 0.75rem 1.4rem;
+}
+
+.loc-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-loc {
+  width: 25px;
+}
+
+.location-btn {
+  cursor: pointer;
+  background-color: #a03d1b;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 300;
+  justify-content: center;
+  width: 90%;
+  color: white;
+  font-size: 22px;
+  margin-top: 1rem;
+  padding: 0.8rem 0rem;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+  border: none;
+}
+
+.location-btn:hover {
+  transition: all ease 0.3s;
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+.city-info {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.city-info-statue {
+  color: #1c1c1c;
+  font-size: 40px;
+  margin-top: 1rem;
+}
+
+.city-info-img {
+  width: 140px;
+}
+
+.temp {
+  font-size: 50px;
+  color: #1c1c1c;
+}
+
+.city-info-date {
+  color: #1c1c1c;
+  font-size: 17px;
+}
+
+.city-name-wrapper {
+  display: flex;
+  align-items: end;
+}
+
+.location-icon {
+  width: 30px;
+  color: #eb150b;
+}
+
+.city-name {
+  font-size: 24px;
+  margin-top: 1rem;
+}
+
+.other-info-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.other-info {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.other-info-img {
+  width: 50px;
+  color: #1c1c1c;
+}
+
+.other-info-text {
+  font-size: 20px;
+  color: #1c1c1c;
+}
+
+.other-info-name {
+  font-size: 17px;
+  color: #1c1c1c;
+}
+
+.right-container {
+  overflow-y: auto;
+  scrollbar-color: red;
+  scrollbar-width: thin;
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  border-radius: 10px;
+  height: 600px;
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.217);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(5.7px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  text-align: center;
+}
+
+.days-info {
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+  background: white;
+  display: flex;
+  border-radius: 10px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  margin: 0.4rem 1rem;
+}
+.days-info:hover {
+  transition: all ease 0.2s;
+  border: 1px solid #eb150b;
+  background-color: #e2e2e2a1;
+}
+.left-days-info {
+  display: flex;
+}
+
+.date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.days-of-week {
+  padding: 0;
+  font-weight: 200;
+}
+
+.day-status-img {
+  width: 65px;
+}
+
+.days-status-weather {
+  line-height: 50px;
+  font-size: 20px;
+  font-weight: 300;
+}
+
+.max-temp {
+  font-size: 19px;
+  font-weight: 400;
+  color: #a7090f;
+}
+
+.min-temp {
+  font-size: 19px;
+  font-weight: 400;
+  color: #0559c2;
+}
+@media (min-width: 1200px) {
+  /* استایل‌های دسکتاپ بزرگ */
+}
+
+/* دسکتاپ معمولی (بین 1025px تا 1199px) */
+@media (min-width: 1025px) and (max-width: 1199px) {
+  /* استایل‌های دسکتاپ معمولی */
+}
+
+/* تبلت (بین 768px تا 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+}
+/* استایل‌های تبلت */
+
+/* موبایل (تا 767px) */
+@media (max-width: 870px) {
+  .main-container {
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    /* استایل‌های موبایل */
+  }
+  .left-container{
+    width: 100%;
+  }
+  .right-container{
+    width: 100%;
+  }
+}

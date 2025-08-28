@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style/style.css" />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <main class="main-container" id="main">
+      <div class="left-container">
+        <div class="search">
+          <input
+          id="searchInput"
+            type="text"
+            class="search-bar"
+            name="search"
+            placeholder="enter city name"
+          />
+          <button class="search-btn" id="searchBtn">search</button>
+        </div>
+        <div class="loc-wrapper">
+          <button class="location-btn" id="locationBtn">
+            <img
+              src="images/location-map-pin-2-svgrepo-com.svg"
+              class="add-loc"
+              alt=""
+            />
+
+            choose your location
+          </button>
+          <div id="output"></div>
+        </div>
+        <div class="city-info">
+          <h1 class="city-info-statue" id="mainStatus">-</h1>
+          <img src="animated/cloudy-3-day.svg" alt="" class="city-info-img" id="mainStatusIcon"/>
+          <h2 class="temp" id="temperatureNow">-°C</h2>
+          <span class="city-info-date">
+            <span class="week-day"> friday, </span>
+            <span class="day-month"> 7 march, </span>
+            <span class="years">2025</span>
+          </span>
+          <div class="city-name-wrapper">
+            <img
+              src="images/location-svgrepo-com.svg"
+              alt=""
+              class="location-icon"
+              id="locationIcon"
+            />
+            <p class="city-name" id="cityName">-</p>
+          </div>
+        </div>
+        <div class="other-info-wrapper">
+          <div class="other-info">
+            <img
+              src="images/weather-air-pressure-svgrepo-com.svg"
+              class="other-info-img"
+              alt=""
+            />
+            <h2 class="other-info-text" id="pressure">- hPa</h2>
+            <p class="other-info-name">pressure</p>
+          </div>
+          <div class="other-info">
+            <img
+              src="images/wind-svgrepo-com.svg"
+              class="other-info-img"
+              alt=""
+            />
+            <h2 class="other-info-text" id="wind_speed">- m/s</h2>
+            <p class="other-info-name">wind speed</p>
+          </div>
+          <div class="other-info">
+            <img
+              src="images/weather-humidity-rain-svgrepo-com.svg"
+              class="other-info-img"
+              alt=""
+            />
+            <h2 class="other-info-text" id="humidity">-%</h2>
+            <p class="other-info-name">humidity</p>
+          </div>
+        </div>
+      </div>
+      <div class="right-container" id="rightContainer">
+        <!-- <div class="days-info">
+          <div class="left-days-info" id="leftDaysInfo">
+            <div class="date">
+              <h3 class="day">29</h3>
+              <p class="days-of-week">TUE</p>
+            </div>
+            <img src="animated/clear-day.svg" alt="" class="day-status-img" id="dayStatusImg"/>
+            <h2 class="days-status-weather">clear</h2>
+          </div>
+          <div class="temp-wrapper">
+            <h3 class="max-temp">39°C</h3>
+            <h3 class="min-temp">28°C</h3>
+          </div>
+        </div> -->
+        <div class="explain" style="padding: 2rem;">
+          <h2 style="text-align: left; margin-bottom: 1rem;">
+          Here is a brief description of this project.
+          </h2>
+          <p style="text-align: left; color: #1d1d1d; line-height: 2rem; ">
+            This is a weather application project that uses a local database to load information for each city that is searched into the page.
+          </p>
+          <p style="text-align: left; color: #1d1d1d; line-height: 2rem; margin-bottom: 0.5rem;">The following cities are included in the database for example, and you can find out their weather information by searching for the names of these cities.</p>
+          <ul style="font-size: 20px; text-align: left; padding-left: 2rem;">
+            <li style="padding-top: 0.6rem;">Tehran</li>
+            <li style="padding-top: 0.6rem;">Shiraz</li>
+            <li style="padding-top: 0.6rem;">Ahvaz</li>
+            <li style="padding-top: 0.6rem;">Isfahan</li>
+            <li style="padding-top: 0.6rem;">Tabriz</li>
+            <li style="padding-top: 0.6rem;">Mashhad</li>
+          </ul>
+        </div>
+        </div>
+    </main>
+    <script src="scripts/index.js"></script>
+  </body>
+</html>

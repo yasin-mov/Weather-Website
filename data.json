@@ -1,0 +1,352 @@
+{
+  "cities": [
+    {
+      "name": "Tehran",
+      "cityImage": "url('images/cities/Tehran.jpg')",
+      "status": "Rainy",
+      "statusIcon": "animated/rainy-3.svg",
+      "temperatureNow": 15,
+      "temperatureHigh": 25,
+      "temperatureLow": 4,
+      "humidity": 40,
+      "wind_speed": 10,
+      "pressure": 1015,
+      "past_temps": [
+        {
+          "day": "28",
+          "daysOfWeek": "MON",
+          "status": "Rainy",
+          "low": 16,
+          "high": 30
+        },
+        {
+          "day": "29",
+          "daysOfWeek": "TUE",
+          "status": "Cloudy",
+          "low": 17,
+          "high": 32
+        },
+        {
+          "day": "30",
+          "daysOfWeek": "WED",
+          "status": "Sunny",
+          "low": 19,
+          "high": 36
+        }
+      ],
+      "future_temps": [
+        {
+          "day": "01",
+          "daysOfWeek": "FRI",
+          "status": "Partly Cloudy",
+          "low": 16,
+          "high": 28
+        },
+        {
+          "day": "02",
+          "daysOfWeek": "SAT",
+          "status": "Sunny",
+          "low": 18,
+          "high": 33
+        },
+        {
+          "day": "03",
+          "daysOfWeek": "SUN",
+          "status": "Rainy",
+          "low": 15,
+          "high": 27
+        }
+      ]
+    },
+    {
+      "name": "Mashhad",
+      "cityImage": "url('images/cities/Mashhad.jpg')",
+      "status": "Sunny",
+      "statusIcon": "animated/clear-day.svg",
+      "temperatureNow": 28,
+      "temperatureHigh": 34,
+      "temperatureLow": 20,
+      "humidity": 25,
+      "wind_speed": 8,
+      "pressure": 1008,
+      "past_temps": [
+        {
+          "day": "28",
+          "daysOfWeek": "MON",
+          "status": "Sunny",
+          "low": 19,
+          "high": 32
+        },
+        {
+          "day": "29",
+          "daysOfWeek": "TUE",
+          "status": "Sunny",
+          "low": 20,
+          "high": 33
+        },
+        {
+          "day": "30",
+          "daysOfWeek": "WED",
+          "status": "Partly Cloudy",
+          "low": 21,
+          "high": 31
+        }
+      ],
+      "future_temps": [
+        {
+          "day": "01",
+          "daysOfWeek": "FRI",
+          "status": "Sunny",
+          "low": 22,
+          "high": 35
+        },
+        {
+          "day": "02",
+          "daysOfWeek": "SAT",
+          "status": "Cloudy",
+          "low": 20,
+          "high": 30
+        },
+        {
+          "day": "03",
+          "daysOfWeek": "SUN",
+          "status": "Rainy",
+          "low": 18,
+          "high": 28
+        }
+      ]
+    },
+    {
+      "name": "Isfahan",
+      "cityImage": "url('images/cities/Isfahan.jpg')",
+      "status": "Cloudy",
+      "statusIcon": "animated/cloudy.svg",
+      "temperatureNow": 22,
+      "temperatureHigh": 29,
+      "temperatureLow": 15,
+      "humidity": 35,
+      "wind_speed": 12,
+      "pressure": 1012,
+      "past_temps": [
+        {
+          "day": "28",
+          "daysOfWeek": "MON",
+          "status": "Cloudy",
+          "low": 14,
+          "high": 27
+        },
+        {
+          "day": "29",
+          "daysOfWeek": "TUE",
+          "status": "Sunny",
+          "low": 15,
+          "high": 28
+        },
+        {
+          "day": "30",
+          "daysOfWeek": "WED",
+          "status": "Rainy",
+          "low": 13,
+          "high": 25
+        }
+      ],
+      "future_temps": [
+        {
+          "day": "01",
+          "daysOfWeek": "FRI",
+          "status": "Cloudy",
+          "low": 16,
+          "high": 29
+        },
+        {
+          "day": "02",
+          "daysOfWeek": "SAT",
+          "status": "Sunny",
+          "low": 17,
+          "high": 31
+        },
+        {
+          "day": "03",
+          "daysOfWeek": "SUN",
+          "status": "Partly Cloudy",
+          "low": 15,
+          "high": 28
+        }
+      ]
+    },
+    {
+      "name": "Shiraz",
+      "cityImage": "url('images/cities/Shiraz.jpg')",
+      "status": "Partly Cloudy",
+      "statusIcon": "animated/cloudy-3-day.svg",
+      "temperatureNow": 26,
+      "temperatureHigh": 32,
+      "temperatureLow": 18,
+      "humidity": 30,
+      "wind_speed": 9,
+      "pressure": 1010,
+      "past_temps": [
+        {
+          "day": "28",
+          "daysOfWeek": "MON",
+          "status": "Sunny",
+          "low": 17,
+          "high": 30
+        },
+        {
+          "day": "29",
+          "daysOfWeek": "TUE",
+          "status": "Partly Cloudy",
+          "low": 18,
+          "high": 31
+        },
+        {
+          "day": "30",
+          "daysOfWeek": "WED",
+          "status": "Cloudy",
+          "low": 19,
+          "high": 29
+        }
+      ],
+      "future_temps": [
+        {
+          "day": "01",
+          "daysOfWeek": "FRI",
+          "status": "Sunny",
+          "low": 20,
+          "high": 33
+        },
+        {
+          "day": "02",
+          "daysOfWeek": "SAT",
+          "status": "Rainy",
+          "low": 18,
+          "high": 28
+        },
+        {
+          "day": "03",
+          "daysOfWeek": "SUN",
+          "status": "Cloudy",
+          "low": 17,
+          "high": 27
+        }
+      ]
+    },
+    {
+      "name": "Tabriz",
+      "cityImage": "url('images/cities/Tabriz.jpg')",
+      "status": "Cloudy",
+      "statusIcon": "animated/cloudy.svg",
+      "temperatureNow": 20,
+      "temperatureHigh": 26,
+      "temperatureLow": 12,
+      "humidity": 45,
+      "wind_speed": 11,
+      "pressure": 1018,
+      "past_temps": [
+        {
+          "day": "28",
+          "daysOfWeek": "MON",
+          "status": "Rainy",
+          "low": 11,
+          "high": 24
+        },
+        {
+          "day": "29",
+          "daysOfWeek": "TUE",
+          "status": "Cloudy",
+          "low": 12,
+          "high": 25
+        },
+        {
+          "day": "30",
+          "daysOfWeek": "WED",
+          "status": "Sunny",
+          "low": 13,
+          "high": 27
+        }
+      ],
+      "future_temps": [
+        {
+          "day": "01",
+          "daysOfWeek": "FRI",
+          "status": "Cloudy",
+          "low": 14,
+          "high": 26
+        },
+        {
+          "day": "02",
+          "daysOfWeek": "SAT",
+          "status": "Sunny",
+          "low": 15,
+          "high": 28
+        },
+        {
+          "day": "03",
+          "daysOfWeek": "SUN",
+          "status": "Partly Cloudy",
+          "low": 13,
+          "high": 25
+        }
+      ]
+    },
+    {
+      "name": "Ahvaz",
+      "cityImage": "url('images/cities/Ahvaz.jpg')",
+      "status": "Sunny",
+      "statusIcon": "animated/clear-day.svg",
+      "temperatureNow": 47,
+      "temperatureHigh": 49,
+      "temperatureLow": 34,
+      "humidity": 10,
+      "wind_speed": 14,
+      "pressure": 1002,
+      "past_temps": [
+        {
+          "day": "28",
+          "daysOfWeek": "MON",
+          "status": "Sunny",
+          "low": 33,
+          "high": 48
+        },
+        {
+          "day": "29",
+          "daysOfWeek": "TUE",
+          "status": "Sunny",
+          "low": 34,
+          "high": 49
+        },
+        {
+          "day": "30",
+          "daysOfWeek": "WED",
+          "status": "Sunny",
+          "low": 34,
+          "high": 50
+        }
+      ],
+      "future_temps": [
+        {
+          "day": "01",
+          "daysOfWeek": "FRI",
+          "status": "Sunny",
+          "low": 35,
+          "high": 50
+        },
+        {
+          "day": "02",
+          "daysOfWeek": "SAT",
+          "status": "Sunny",
+          "low": 35,
+          "high": 49
+        },
+        {
+          "day": "03",
+          "daysOfWeek": "SUN",
+          "status": "Sunny",
+          "low": 34,
+          "high": 48
+        }
+      ]
+    }
+  ]
+}
