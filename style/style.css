@@ -17,8 +17,9 @@ body {
   align-items: center;
 }
 .main-container {
-  gap: 3rem;
-  height: 600px;
+  max-width: 1400px;
+  gap: 5rem;
+  height: 800px;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -31,10 +32,12 @@ body {
 
 .left-container {
   display: flex;
+  align-items: stretch;
+  justify-content: space-evenly;
   flex-direction: column;
-  width: 400px;
+  width: 500px;
+  height: 700px;
   border-radius: 15px;
-  height: 600px;
   /* From https://css.glass */
   background: rgba(255, 255, 255, 0.27);
   border-radius: 16px;
@@ -51,11 +54,11 @@ body {
 }
 
 .search-bar {
-  font-size: 17px;
+  width: 70%;
+  font-size: 20px;
   border: 1px solid rgb(218, 218, 218);
-  border-radius: 20px;
-  margin-top: 1rem;
-  padding: 0.7rem 2.6rem;
+  border-radius: 5px;
+  padding: 1rem 2rem;
 }
 
 .search-bar:focus {
@@ -67,11 +70,10 @@ body {
   cursor: pointer;
   background-color: #426261;
   color: white;
-  font-size: 17px;
-  border-radius: 0 30px 30px 0;
+  font-size: 20px;
+  border-radius: 5px;
   border: none;
-  margin-left: -40px;
-  padding: 0.75rem 1.4rem;
+  padding: 1rem 1rem;
 }
 
 .loc-wrapper {
@@ -95,7 +97,6 @@ body {
   width: 90%;
   color: white;
   font-size: 22px;
-  margin-top: 1rem;
   padding: 0.8rem 0rem;
   border-radius: 10px;
   box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
@@ -183,9 +184,9 @@ body {
   scrollbar-width: thin;
   display: flex;
   flex-direction: column;
-  width: 400px;
+  width: 500px;
+  height: 700px;
   border-radius: 10px;
-  height: 600px;
   /* From https://css.glass */
   background: rgba(255, 255, 255, 0.217);
   border-radius: 16px;
@@ -255,11 +256,37 @@ body {
 
 /* دسکتاپ معمولی (بین 1025px تا 1199px) */
 @media (min-width: 1025px) and (max-width: 1199px) {
+  .main-container {
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    /* استایل‌های موبایل */
+  }
+  .left-container {
+    width: 100%;
+  }
+  .right-container {
+    width: 100%;
+  }
   /* استایل‌های دسکتاپ معمولی */
 }
 
 /* تبلت (بین 768px تا 1024px) */
 @media (min-width: 768px) and (max-width: 1024px) {
+  .main-container {
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    /* استایل‌های موبایل */
+  }
+  .left-container {
+    width: 100%;
+  }
+  .right-container {
+    width: 100%;
+  }
 }
 /* استایل‌های تبلت */
 
@@ -272,10 +299,10 @@ body {
     width: 70%;
     /* استایل‌های موبایل */
   }
-  .left-container{
+  .left-container {
     width: 100%;
   }
-  .right-container{
+  .right-container {
     width: 100%;
   }
 }
